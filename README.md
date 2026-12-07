@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindHive/perception-inversion/shared-now](https://github.com/HaveMindHive/perception-inversion/tree/main/shared-now), with its full history. This copy is archived and read-only.
+
 # Shared now
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24635025.svg)](https://doi.org/10.5281/zenodo.24635025)
